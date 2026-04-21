@@ -1,7 +1,7 @@
 from flask import Flask, render_template
-
+# Create a Flask app
 app = Flask(__name__)
-
+# Define a route for the home page
 @app.route("/")
 def home():
     courses = [
@@ -10,7 +10,7 @@ def home():
         {"title": "CI/CD & Containers", "image": "devops.png", "desc": "Master Jenkins, Docker, Kubernetes, and GitHub Actions."},
     ]
     return render_template("index.html", courses=courses)
-
+# Run the Flask app
 if __name__ == "__main__":
     app.run(debug=True)
 
